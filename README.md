@@ -1,6 +1,7 @@
 # Next Word Prediction for Multiple Sentences
 
 A beginner-friendly Python project that predicts possible next words using Unigram, Bigram, and Trigram language models. The app uses NLTK for tokenization and Streamlit for its interactive website.
+🌐live website:[https://next-word-prediction-bvasqslveyjp8b7tsfdnvv.streamlit.app/]
 
 ## Features
 
